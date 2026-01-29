@@ -1,0 +1,105 @@
+
+
+<!-- I used W3 schools to learn the following three properties and implemented them into my CSS code
+ 1. Float- I used this property to push my product image to the right of the screen so that 
+          the text runs alongside it on the left
+  2. Rotate- I used this property to rotate the tagline so that it was diagonal. It looks
+            a little tacky, but I think it helps it stand out and seem more 'catchphrase-y'
+  3. Scale- I used the scale property to make the tagline 2x bigger. I tried to use the line-height,
+            width, and height but none of those were as convenient or good as using the scale feature. 
+            -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kitchen Aid Stand Mixer</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=TASA+Explorer:wght@400..800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <header>
+      <!-- Product Name -->
+      <h1>Kitchen Aid Stand Mixer</h1>
+      <!-- Product Tagline -->
+      <p id="tagline">"Make <em>More</em> Than A Meal"</p>
+    </header>
+
+    <main>
+      <!-- Product Image -->
+      <img
+        src="https://m.media-amazon.com/images/I/712bWH1KOiL._AC_SL1500_.jpg"
+        alt="White Kitchen Aid Mixer Facing Forward"
+        width="200px"
+      />
+
+      <br />
+      <br />
+      <div>
+        <!-- Add to Cart Button -->
+        <button>Add to Cart</button>
+
+        <!-- Product description -->
+        <h2>Product Description</h2>
+        <p>
+          5 quart stainless steel mixing bowl with comfortable handle for small
+          or large batches. Dishwasher safe.
+        </p>
+
+        <!-- Key Features -->
+        <h3>Key Features</h3>
+        <ul>
+          <li><strong>Tilt-head design</strong> for easier mixing</li>
+          <li><strong>Pouring shield</strong> to prevent messes</li>
+          <li><strong>10 different speeds</strong>. Perfect for any recipe</li>
+        </ul>
+
+        <!-- Instructions -->
+        <h3>Instructions for use</h3>
+        <ol>
+          <li>Tilt head away from bowl. Pour desired ingredients inside.</li>
+          <li>Tilt head towards bowl. Select desired mixing speed</li>
+          <li>Turn mixer to off. Remove bowl and enjoy!</li>
+        </ol>
+        <!-- Table with specification stuff -->
+        <table>
+          <tr>
+            <th>Weight</th>
+            <th>Dimensions</th>
+            <th>Materials</th>
+          </tr>
+          <tr>
+            <td>11 KG</td>
+            <td>9.3"D x 14.3"W x 14"H</td>
+            <td>Stainless Steel</td>
+          </tr>
+        </table>
+      </div>
+    </main>
+    <br />
+    <br />
+    <footer>
+      <!-- Product Website -->
+      <a
+        class="link"
+        href="https://www.kitchenaid.com/countertop-appliances/stand-mixers/tilt-head-stand-mixers"
+        target="_blank"
+        >Link to Product Website</a
+      >
+      <br />
+      <br />
+      <!-- Contact Info -->
+      <a class="link" href="tel:18558459684" target="_blank"
+        >Contact us with any questions 1-(855) 845-9684</a
+      >
+    </footer>
+  </body>
+</html>
